@@ -5,11 +5,11 @@
 * Cliquer sur le cube pour l'initialiser
 
 # Détails
-Le owner du terminal doit être "estate manager".
-Créer une toute petite parcelle en y interdisant l'acces puis y poser le terminal dessus.
-Découper les parcelles mises à disposition.
-Noter un point de coordonnées à l'intérieur de cette parcelle.
-Ajouter le point de coordonnées de chaque parcelle mise à disposition dans la notecard.
+* Le owner du terminal doit être "estate manager".
+* Créer une toute petite parcelle en y interdisant l'acces puis y poser le terminal dessus.
+* Découper les parcelles mises à disposition.
+* Noter un point de coordonnées à l'intérieur de cette parcelle.
+* Ajouter le point de coordonnées de chaque parcelle mise à disposition dans la notecard.
 
 # Détails de la notecard
 ## terminal_password
@@ -28,8 +28,8 @@ Ceci est la description de la parcelle qui sera remise quand la date sera expir�
 Comme déjà dit (pour ceux qui suivent pas), on doit donner un point de coordonnées pris dans chaque parcelle mise à disposition (pas besoin de la valeur en z).
 Chaque parcelle doit être entrée sur une ligne comme ceci : 
 
-parcel=<32,32,0>
-parcel=<195,67,0>
+`parcel=<32,32,0>`
+`parcel=<195,67,0>`
 etc...
 Bien sûr, ne pas mettre à disposition la parcelle sur laquelle le cube est posé...
 
