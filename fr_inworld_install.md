@@ -28,8 +28,10 @@ Ceci est la description de la parcelle qui sera remise quand la date sera expir�
 Comme déjà dit (pour ceux qui suivent pas), on doit donner un point de coordonnées pris dans chaque parcelle mise à disposition (pas besoin de la valeur en z).
 Chaque parcelle doit être entrée sur une ligne comme ceci : 
 
-```parcel=<32,32,0>
-parcel=<195,67,0>```
+```
+parcel=<32,32,0>
+parcel=<195,67,0>
+```
 etc...
 Bien sûr, ne pas mettre à disposition la parcelle sur laquelle le cube est posé...
 
